@@ -1,0 +1,21 @@
+bankName: "Barclays"
+statementType: "CAMT.053"
+rules:
+  - field: "accountId"
+    type: "MANDATORY"
+    errorMessage: "Account ID is required"
+  - field: "transactionType"
+    type: "ENUM_RESTRICTED"
+    errorMessage: "Invalid transaction type"
+    allowedValues:
+      - "NTRF"
+      - "CHQ"
+      - "FEE"
+  - field: "reference"
+    type: "LENGTH_RESTRICTED"
+    errorMessage: "Reference exceeds max length"
+    maxLength: 35
+  - field: "narrative"
+    type: "FORMAT_RULE"
+    errorMessage: "Narrative contains invalid characters"
+    formatRegex: "^[a-zA-Z0-9 ]+$"

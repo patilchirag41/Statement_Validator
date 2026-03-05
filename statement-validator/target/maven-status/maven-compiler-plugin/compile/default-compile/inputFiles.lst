@@ -1,0 +1,14 @@
+C:\Statement_Validator\statement-validator\src\main\java\com\statementvalidator\model\Balance.java
+C:\Statement_Validator\statement-validator\src\main\java\com\statementvalidator\model\CreditDebitIndicator.java
+C:\Statement_Validator\statement-validator\src\main\java\com\statementvalidator\model\Entry.java
+C:\Statement_Validator\statement-validator\src\main\java\com\statementvalidator\model\Statement.java
+C:\Statement_Validator\statement-validator\src\main\java\com\statementvalidator\parser\CAMTParser.java
+C:\Statement_Validator\statement-validator\src\main\java\com\statementvalidator\parser\MTParser.java
+C:\Statement_Validator\statement-validator\src\main\java\com\statementvalidator\reconciliation\ReconciliationEngine.java
+C:\Statement_Validator\statement-validator\src\main\java\com\statementvalidator\reporting\ValidationReportAggregator.java
+C:\Statement_Validator\statement-validator\src\main\java\com\statementvalidator\rules\BankProfile.java
+C:\Statement_Validator\statement-validator\src\main\java\com\statementvalidator\rules\InvalidConfigurationException.java
+C:\Statement_Validator\statement-validator\src\main\java\com\statementvalidator\rules\RuleDefinition.java
+C:\Statement_Validator\statement-validator\src\main\java\com\statementvalidator\rules\RuleEngine.java
+C:\Statement_Validator\statement-validator\src\main\java\com\statementvalidator\rules\RuleLoader.java
+C:\Statement_Validator\statement-validator\src\main\java\com\statementvalidator\rules\RuleType.java

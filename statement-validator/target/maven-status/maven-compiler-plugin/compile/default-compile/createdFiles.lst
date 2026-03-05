@@ -1,0 +1,15 @@
+com\statementvalidator\model\CreditDebitIndicator.class
+com\statementvalidator\model\Balance.class
+com\statementvalidator\rules\RuleEngine.class
+com\statementvalidator\rules\RuleDefinition.class
+com\statementvalidator\model\Statement.class
+com\statementvalidator\parser\CAMTParser.class
+com\statementvalidator\reporting\ValidationReportAggregator.class
+com\statementvalidator\rules\InvalidConfigurationException.class
+com\statementvalidator\model\Entry.class
+com\statementvalidator\rules\RuleLoader$1.class
+com\statementvalidator\reconciliation\ReconciliationEngine.class
+com\statementvalidator\rules\BankProfile.class
+com\statementvalidator\rules\RuleLoader.class
+com\statementvalidator\rules\RuleType.class
+com\statementvalidator\parser\MTParser.class
